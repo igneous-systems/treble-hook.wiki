@@ -1,6 +1,6 @@
 ### [Installation](Installation)
 
-### [PubSub Hook API](PubSub Hook API)
+### [Pub-Sub Hook API](PubSub-Hook-API)
 
 ### [Configuration API](Configuration API)
 
