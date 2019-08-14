@@ -1,1 +1,1 @@
-This is where the configuration api goes
+Coming soon.
