@@ -17,7 +17,7 @@ The hook returns a `SubscriptionTuple` type, which is an array containing three 
 
 ### Typescript syntax:
 
-When using Typescript, the **usePubSub** hook accepts a generic identifier that determines the data type for the topic's state value. This data type will be enforced by the Typescript compiler at build time.
+When using Typescript, the **usePubSub** hook accepts a generic identifier that determines the data type for the topic's state value. This data type will be enforced by the Typescript compiler at build time so that all default state and published state adhere to the declared type.
 
 `const [month, pubMonth, unpubMonth] = usePubSub<string>('ActiveMonth', 'May')`
 
