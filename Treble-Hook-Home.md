@@ -45,24 +45,6 @@ See the live example code for a peek at how we use enums/interfaces to help enfo
 
 Brought to you by the engineering team at [Igneous](https://www.igneous.io/). Speaking of, we're always on the lookout for fun-loving, passionate engineers; visit [Igneous culture and careers](https://www.igneous.io/culture-and-careers) to learn more.
 
-## Issues
-
-### Bugs
-
-Find something we missed? File a bug and we'll take it from there. Want to fix yourself? See Contributing section below.
-
-[Where bugs are trapped and squashed...](https://github.com/igneous-systems/treble-hook/labels/bug)
-
-### Feaure Requests
-
-Got a cool feature idea? By all means do submit it. Is your idea already added by someone else? Vote for it via a Github reaction to help bump its roadmap priority.
-
-[Where features requests molt...](https://github.com/igneous-systems/treble-hook/labels/enhancement)
-
-## Contributing
-
-For now, we're keeping contributions internal, but that will change in the near future. Keep an eye out for our contribution guide (coming soon).
-
 ## Liscense
 
 MIT
