@@ -1,3 +1,27 @@
+## tldr;
+
+```typescript
+import { configPubSub } from 'treble-hook'
+
+//
+// you'll want to do this somewhere higher
+// up in your application (e.g. in App.ts/App.js)
+//
+configPubSub({
+  suppressDupeStateWarning: true,
+  topicConfig: {
+    'My Most Awesome Topic': {
+      allowDupeState: true,
+    },
+    'My Second-Most Awesome Topic': {
+      allowDupeState: false,
+    },
+  },
+})
+```
+
+## Overview
+
 The treble-hook configuration API exposes options that control certain run-time behaviors. As of the GA release, there are only two different configuration settings; however, the structure is there to add more configuration options in the future.
 
 There are two scopes of configuration available in treble-hook:
