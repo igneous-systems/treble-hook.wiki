@@ -1,6 +1,6 @@
 ## usePubSub
 
-The **`usePubSub`** hook subscribes a React function component to a **topic**.
+The **`usePubSub`** hook subscribes a React _function_ component to a **topic**.
 
 The hook takes two arguments:
 
