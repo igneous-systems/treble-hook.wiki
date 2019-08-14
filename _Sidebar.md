@@ -9,3 +9,7 @@
 ### [Best Practices](Best-Practices)
 
 ### [Examples on Codesandbox](Examples-on-Codesandbox)
+
+### [Issues](Issues)
+
+### [Contributing](Contributing)
