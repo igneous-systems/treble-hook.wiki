@@ -1,10 +1,10 @@
-### For Yarn users
+### For Yarn users...
 
 ```js
 yarn add treble-hook
 ```
 
-### For NPM users
+### For NPM users...
 
 ```js
 npm install --save treble-hook
