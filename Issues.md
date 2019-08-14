@@ -1,6 +1,6 @@
 ### Bugs
 
-Find something we missed? File a bug and we'll take it from there. Want to fix yourself? See Contributing section below.
+Find something we missed? File a bug and we'll take it from there. Want to fix yourself? See Contributing section for more info.
 
 [Where bugs are trapped and squashed...](https://github.com/igneous-systems/treble-hook/labels/bug)
 
