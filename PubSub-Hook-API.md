@@ -19,7 +19,7 @@ The hook returns a `SubscriptionTuple` type, which is an array containing three 
 
 When using Typescript, the **usePubSub** hook accepts a generic identifier that determines the data type for the topic's state value. This data type will be enforced by the Typescript compiler at build time.
 
-`const [month, publishMonth, unpublishMonth] = usePubSub<string>('ActiveMonth', 'May')`
+`const [month, pubMonth, unpubMonth] = usePubSub<string>('ActiveMonth', 'May')`
 
 If only the state value is desired, the other tuple elements can be ignored:
 
@@ -27,15 +27,15 @@ If only the state value is desired, the other tuple elements can be ignored:
 
 If only the publish method is desired, then to avoid unused variable linting errors, the `PubSubTupleIndex` enum can be utilized:
 
-`const publishMonth = usePubSub<string>('ActiveMonth', 'May')[PubSubTupleIndex.Publish]`
+`const pubMonth = usePubSub<string>('ActiveMonth', 'May')[PubSubTupleIndex.Publish]`
 
 ### Non-Typescript syntax:
 
-`const [month, publishMonth, unpublishMonth] = usePubSub('ActiveMonth', 'May')`
+`const [month, pubMonth, unpubMonth] = usePubSub('ActiveMonth', 'May')`
 
 If only the publish method is desired, then the respective tuple element index can be used:
 
-`const publishMonth = usePubSub('ActiveMonth', 'May')[1]`
+`const pubMonth = usePubSub('ActiveMonth', 'May')[1]`
 
 
 
