@@ -1,4 +1,4 @@
-### [Home](/igneous-systems/treble-hook/wiki/Treble-Hook-Home)
+### [Home](/igneous-systems/treble-hook/wiki)
 
 ### [Installation](Installation)
 
