@@ -1,3 +1,5 @@
+![Treble-Hook](/igneous-systems/treble-hook/blob/master/doc-assets/treble-hook-3.png)
+
 _Super easy way to get "hooked" on subscribe-and-publish in React with no dependencies and no cruft._
 
 ## Motivation
