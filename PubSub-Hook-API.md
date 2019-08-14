@@ -1,1 +1,44 @@
-This is where the pubsub hook api goes
+## usePubSub
+
+The **`usePubSub`** hook subscribes a React component to a **topic**.
+
+The hook takes two arguments:
+
+1. Topic (`topic`)
+2. Default State (`defaultState`)
+
+The hook returns a `SubscriptionTuple` type, which is an array containing three elements as follows:
+
+|Tuple Element Index|Tuple Element Description|
+|-----|-------|
+|0|The **_topic's current state value_**. This is similar to the first element returned from the `useState` React hook, except that the state is shared by all subscribers of the topic.|
+|1|The _**topic's publish method**_. Likewise, this is similar to the second element returned from the `useState` React hook, except that the value dispatched will notify all subscribers of this topic of the new state value (i.e. the dispatch is not just localized to the calling component).|
+|3|The _**topic's un-subscribe method**_, which when called will remove the calling component from the topic's subscription list and will also no longer allow the component to publish state to the topic.|
+
+### Typescript syntax:
+
+When using Typescript, the **usePubSub** hook accepts a generic identifier that determines the data type for the topic's state value. This data type will be enforced by the Typescript compiler at build time.
+
+`const [month, publishMonth, unpublishMonth] = usePubSub<string>('ActiveMonth', 'May')`
+
+If only the state value is desired, the other tuple elements can be ignored:
+
+`const [month] = usePubSub<string>('ActiveMonth', 'May')`
+
+If only the publish method is desired, then to avoid unused variable linting errors, the `PubSubTupleIndex` enum can be utilized:
+
+`const publishMonth = usePubSub<string>('ActiveMonth', 'May')[PubSubTupleIndex.Publish]`
+
+### Non-Typescript syntax:
+
+`const [month, publishMonth, unpublishMonth] = usePubSub('ActiveMonth', 'May')`
+
+If only the publish method is desired, then the respective tuple element index can be used:
+
+`const publishMonth = usePubSub('ActiveMonth', 'May')[1]`
+
+
+
+
+
+
