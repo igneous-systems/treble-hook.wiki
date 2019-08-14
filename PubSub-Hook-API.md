@@ -27,6 +27,23 @@ When using Typescript, the **usePubSub** hook accepts a generic identifier that 
 
 ```typescript
 const [month, pubMonth, unpubMonth] = usePubSub<string>('ActiveMonth', 'May')
+
+useEffect(() => {
+
+  console.log('By default, the month is:', month)
+  // will log "By default, the month is: May
+
+  pubMonth('July')
+
+}, [])
+
+useEffect(() => {
+
+  console.log('The month is now:', month)
+  // will log "The month is now: July
+
+}, [month])
+
 ```
 
 If only the state value is desired, the other tuple elements can be ignored:
@@ -39,6 +56,8 @@ If only the publish method is desired, then to avoid unused variable linting err
 
 ```typescript
 const pubMonth = usePubSub<string>('ActiveMonth', 'May')[PubSubTupleIndex.Publish]
+
+pubMonth('July')
 ```
 
 ### Non-Typescript syntax:
@@ -51,6 +70,8 @@ If only the publish method is desired, then the respective tuple element index c
 
 ```javascript
 const pubMonth = usePubSub('ActiveMonth', 'May')[1]
+
+pubMonth('July')
 ```
 
 
