@@ -13,7 +13,7 @@ The hook returns a `SubscriptionTuple` type, which is an array containing three 
 |-----|-------|
 |0|The **_topic's current state value_**. This is similar to the first element returned from the `useState` React hook, except that the state is shared by all subscribers of the topic.|
 |1|The _**topic's publish method**_. Likewise, this is similar to the second element returned from the `useState` React hook, except that the value dispatched will notify all subscribers of this topic of the new state value (i.e. the dispatch is not just localized to the calling component).|
-|2|<p>The _**topic's un-subscribe method**_, which when called will remove the calling component from the topic's subscription list and will also no longer allow the component to publish state to the topic.</p> <p>NOTE: Treble-Hook automatically unsubscribes a component when it loses scope (i.e. is un-mounted), so it's not necessary to do this for clean-up, rather this should be done if, for some reason, your component needs to explicitly drop a subscription based on a scenario specific to your application.</p>|
+|2|<p>The _**topic's un-subscribe method**_, which when called will remove the calling component from the topic's subscription list and will also no longer allow the component to publish state to the topic or receive state from the topic.</p> <p>NOTE: Treble-Hook automatically unsubscribes a component when it loses scope (i.e. is un-mounted), so it's not necessary to do this for clean-up, rather this should be done if, for some reason, your component needs to explicitly drop a subscription based on a scenario specific to your application.</p>|
 
 ### ES6 Import
 
