@@ -13,7 +13,7 @@ The hook returns a `SubscriptionTuple` type, which is an array containing three 
 |-----|-------|
 |0|The **_topic's current state value_**. This is similar to the first element returned from the `useState` React hook, except that the state is shared by all subscribers of the topic.|
 |1|The _**topic's publish method**_. Likewise, this is similar to the second element returned from the `useState` React hook, except that the value dispatched will notify all subscribers of this topic of the new state value (i.e. the dispatch is not just localized to the calling component).|
-|2|The _**topic's un-subscribe method**_, which when called will remove the calling component from the topic's subscription list and will also no longer allow the component to publish state to the topic.|
+|2|<p>The _**topic's un-subscribe method**_, which when called will remove the calling component from the topic's subscription list and will also no longer allow the component to publish state to the topic.</p> <p>NOTE: Treble-Hook automatically unsubscribes a component when it loses scope (i.e. is un-mounted), so it's not necessary to do this for clean-up, rather this should be done if, for some reason, your component needs to explicitly drop a subscription based on a scenario specific to your application.</p>|
 
 ### ES6 Import
 
@@ -26,7 +26,7 @@ import { usePubSub, PubSubTupleIndex } from 'treble-hook'
 When using Typescript, the **usePubSub** hook accepts a generic identifier that determines the data type for the topic's state value. This data type will be enforced by the Typescript compiler at build time so that all default state and published state adhere to the declared type.
 
 ```typescript
-const [month, pubMonth, unpubMonth] = usePubSub<string>('ActiveMonth', 'May')
+const [month, pubMonth, unsubMonth] = usePubSub<string>('ActiveMonth', 'May')
 
 useEffect(() => {
 
@@ -34,6 +34,19 @@ useEffect(() => {
   // will log "By default, the month is: May"
 
   pubMonth('July')
+
+  return () => {
+
+    //
+    // unsubscribe from month topic when component un-mounts
+    //
+    // NOTE: This is an unnecessary call and is simply
+    // shown to display usage as treble-hook will always
+    // un-subscribe a component from topics on un-mount.
+    //
+    unsubMonth()
+
+  }
 
 }, [])
 
@@ -63,7 +76,7 @@ pubMonth('July')
 ### Non-Typescript syntax:
 
 ```javascript
-const [month, pubMonth, unpubMonth] = usePubSub('ActiveMonth', 'May')
+const [month, pubMonth] = usePubSub('ActiveMonth', 'May')
 ```
 
 If only the publish method is desired, then the respective tuple element index can be used:
