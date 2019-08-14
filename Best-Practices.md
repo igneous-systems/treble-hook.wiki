@@ -1,1 +1,1 @@
-This is where best practices goes
+Coming soon.
