@@ -31,7 +31,7 @@ const [month, pubMonth, unpubMonth] = usePubSub<string>('ActiveMonth', 'May')
 useEffect(() => {
 
   console.log('By default, the month is:', month)
-  // will log "By default, the month is: May
+  // will log "By default, the month is: May"
 
   pubMonth('July')
 
@@ -40,7 +40,7 @@ useEffect(() => {
 useEffect(() => {
 
   console.log('The month is now:', month)
-  // will log "The month is now: July
+  // will log "The month is now: July"
 
 }, [month])
 
