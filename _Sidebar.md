@@ -1,3 +1,5 @@
+![Treble-Hook](/igneous-systems/treble-hook/blob/master/doc-assets/treble-hook-3.png)
+
 ### [Home](/igneous-systems/treble-hook/wiki)
 
 ### [Installation](Installation)
