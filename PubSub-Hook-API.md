@@ -18,7 +18,7 @@ The hook returns a `SubscriptionTuple` type, which is an array containing three 
 ### ES6 Import
 
 ```javascript
-import { usePubSub } from 'treble-hook'
+import { usePubSub, PubSubTupleIndex } from 'treble-hook'
 ```
 
 ### Typescript syntax:
